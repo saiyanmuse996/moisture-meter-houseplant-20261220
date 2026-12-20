@@ -10,6 +10,9 @@ plea, no cat, no moving house.
 import os
 
 # 111 of the 160 characters the gate allows; one line, no second line.
+# Runner-up was the swiped-away watering reminder ("a notification with
+# leaves"); it winks where the meter scene just states the evidence, so
+# the meter stays.
 ENTRY = "You stuck a moisture meter in me, it read dry, and you put the meter away like it was the one that needed help."
 
 assert 1 <= len(ENTRY) <= 160, len(ENTRY)
